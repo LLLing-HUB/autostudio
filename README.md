@@ -19,13 +19,16 @@
   - 7-Zip 官方下载：[https://www.7-zip.org/](https://www.7-zip.org/)
   - 7-Zip-zstd 官方下载：[https://www.7-zip-zstd.cn/]((https://www.7-zip-zstd.cn/))
   - WinRAR 官方下载：[https://www.rarlab.com/](https://www.rarlab.com/)
-- 百度网盘下载：
-  - 链接: https://pan.baidu.com/s/1TKezz7tWXSspREJEom1E7g?pwd=7pxb 提取码: 7pxb
+百度网盘下载：
+  - 链接: https://pan.baidu.com/s/1TKezz7tWXSspREJEom1E7g?
+  - 提取码: 7pxb
   - 先转存后下载，避免链接失效！！！
 
 ### 使用方式
 1. 从下方网盘下载最新版单文件 exe
-  - 链接: https://pan.baidu.com/s/1HijahfDnGc2uft2cpi1yPw?pwd=avet 提取码: avet 
+  - 链接: https://pan.baidu.com/s/1HijahfDnGc2uft2cpi1yPw?
+  - 提取码: avet
+  - 先转存后下载，避免链接失效！！！
 2. 双击运行 `AutoStudio.exe`
 3. 首次使用进入「设置」页面，配置 7-Zip / WinRAR 的可执行文件路径（程序会自动尝试检测默认安装路径）
 4. 进入「自动化流水线」页面，编排压缩步骤，配置源目录与输出目录
