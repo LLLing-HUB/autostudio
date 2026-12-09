@@ -59,6 +59,8 @@
 | 4 | 修改扩展名 | 新后缀：`mp4` | RAR 压缩包伪装为 mp4 文件 |
 | 5 | 重命名 | 清理中间命名痕迹 | 输出最终文件名 |
 
+<img width="1229" height="840" alt="image" src="https://github.com/user-attachments/assets/aff600f4-6aa2-464e-95a8-d26d0b06fb6f" />
+
 #### 场景2：分卷压缩 → 归集 → 二次压缩
 | 步骤 | 类型 | 配置 | 效果 |
 |------|------|------|------|
@@ -75,6 +77,8 @@
 ### WinRAR 引擎
 - 支持压缩格式：`rar`、`zip`
 - 支持参数：压缩等级、字典大小、分卷大小、密码、固实压缩、恢复记录、锁定压缩包、自解压格式
+
+<img width="1233" height="994" alt="image" src="https://github.com/user-attachments/assets/17598e6b-6ea9-4f78-994c-0f4aa8384996" />
 
 ## 🔧 开发技术栈
 - UI 框架：WPF
