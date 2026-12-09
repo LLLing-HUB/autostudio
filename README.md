@@ -1,4 +1,4 @@
-# AutoStudio
+# AutoStudio v1.0.5
 一款面向 Windows 平台的纯压缩导向、双内核、可自由编排流水线的桌面压缩工具。基于 7-Zip 与 WinRAR 官方命令行程序封装，无需编写脚本，通过可视化步骤编排即可实现多层嵌套压缩、分卷处理、文件伪装、批量自动处理等进阶需求。
 
 ## ✨ 核心特性
@@ -59,7 +59,7 @@
 | 4 | 修改扩展名 | 新后缀：`mp4` | RAR 压缩包伪装为 mp4 文件 |
 | 5 | 重命名 | 清理中间命名痕迹 | 输出最终文件名 |
 
-<img width="1229" height="840" alt="image" src="https://github.com/user-attachments/assets/aff600f4-6aa2-464e-95a8-d26d0b06fb6f" />
+<img width="1232" height="844" alt="1" src="https://github.com/user-attachments/assets/83c61801-9f3f-4945-b70e-f365ae5cf8d5" />
 
 #### 场景2：分卷压缩 → 归集 → 二次压缩
 | 步骤 | 类型 | 配置 | 效果 |
@@ -78,7 +78,7 @@
 - 支持压缩格式：`rar`、`zip`
 - 支持参数：压缩等级、字典大小、分卷大小、密码、固实压缩、恢复记录、锁定压缩包、自解压格式
 
-<img width="1233" height="994" alt="image" src="https://github.com/user-attachments/assets/17598e6b-6ea9-4f78-994c-0f4aa8384996" />
+<img width="1230" height="842" alt="2" src="https://github.com/user-attachments/assets/77b11ffd-8637-45cf-8c05-ae4183c94229" />
 
 ## 🔧 开发技术栈
 - UI 框架：WPF
