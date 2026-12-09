@@ -19,7 +19,7 @@
   - 7-Zip 官方下载：[https://www.7-zip.org/](https://www.7-zip.org/)
   - 7-Zip-zstd 官方下载：[https://www.7-zip-zstd.cn/](https://www.7-zip-zstd.cn/)
   - WinRAR 官方下载：[https://www.rarlab.com/](https://www.rarlab.com/)
-百度网盘下载：
+- 百度网盘下载：
   - 链接: https://pan.baidu.com/s/1TKezz7tWXSspREJEom1E7g?
   - 提取码: 7pxb
   - 先转存后下载，避免链接失效！！！
