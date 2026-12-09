@@ -17,7 +17,7 @@
 - 操作系统：Windows 10 / Windows 11 x64
 - 运行依赖：需自行安装 **7-Zip / 7-Zip-zstd** 或 **WinRAR**（程序仅调用官方命令行工具，不内置二进制文件）
   - 7-Zip 官方下载：[https://www.7-zip.org/](https://www.7-zip.org/)
-  - 7-Zip-zstd 官方下载：[https://www.7-zip-zstd.cn/]((https://www.7-zip-zstd.cn/))
+  - 7-Zip-zstd 官方下载：[https://www.7-zip-zstd.cn/](https://www.7-zip-zstd.cn/)
   - WinRAR 官方下载：[https://www.rarlab.com/](https://www.rarlab.com/)
 百度网盘下载：
   - 链接: https://pan.baidu.com/s/1TKezz7tWXSspREJEom1E7g?
